@@ -12,7 +12,7 @@
 
 <p align="center"><a href="https://github.com/sunic007/tvinstaller/releases/latest/download/SunicTvInstaller.apk"><img src="../docs/badges/download-en.svg" height="40" align="middle" alt="Download APK"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<picture><img src="https://flagcdn.com/h60/gb.png" height="30" align="middle" alt=""></picture> <b>English</b>&nbsp;&nbsp;&nbsp;<a href="README.ru.md"><img src="https://flagcdn.com/h60/ru.png" height="30" align="middle" alt=""> Русский</a>&nbsp;&nbsp;&nbsp;<a href="README.uz.md"><img src="https://flagcdn.com/h60/uz.png" height="30" align="middle" alt=""> O'zbekcha</a></p>
 
-<p align="center"><sub>Free · Android 7.0+ · <a href="CHANGELOG.md">What's new</a> · <a href="https://sunic007.github.io/tvinstaller/privacy.html">Privacy</a></sub></p>
+<p align="center"><sub>Free · Android 7.0+ · Sunic Apps — <a href="https://sunic.stream">sunic.stream</a> · <a href="CHANGELOG.md">What's new</a> · <a href="https://sunic007.github.io/tvinstaller/privacy.html">Privacy</a></sub></p>
 
 <br clear="left">
 
