@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T15:26:32+00:00",
+  "generated": "2026-12-07T15:17:02+00:00",
   "services": [
     {
       "id": "webos-com-breezyfin-app",
@@ -14,7 +14,7 @@
       "source_repo": "botagas/Breezyfin",
       "package_id": "com.breezyfin.app",
       "root_required": false,
-      "downloads": 16055
+      "downloads": 16498
     },
     {
       "id": "kodi-chorus",
@@ -65,7 +65,7 @@
       "source_repo": "aneeshtigga/immich-webos",
       "package_id": "com.immich.webos",
       "root_required": false,
-      "downloads": 7867
+      "downloads": 8224
     },
     {
       "id": "webos-com-seeky91-immichtv",
@@ -80,7 +80,7 @@
       "source_repo": "Seeky91/immich-tv-webos",
       "package_id": "com.seeky91.immichtv",
       "root_required": false,
-      "downloads": 8245
+      "downloads": 8449
     },
     {
       "id": "webos-org-jellyfin-webos",
@@ -95,7 +95,7 @@
       "source_repo": "jellyfin/jellyfin-webos",
       "package_id": "org.jellyfin.webos",
       "root_required": false,
-      "downloads": 110957
+      "downloads": 111810
     },
     {
       "id": "jellyfin-10-10-z",
@@ -113,7 +113,7 @@
       "icon_asset": "icons/jellyfin-10-10-z.png",
       "app_id": "AprZAARz4r.Jellyfin",
       "package_version": "0.1.0",
-      "downloads": 6388
+      "downloads": 6508
     },
     {
       "id": "jellyfin-10-11-z",
@@ -121,16 +121,16 @@
       "description": "Клиент домашнего медиасервера Jellyfin",
       "category": "Медиатеки и медиасерверы",
       "platform": "tizen",
-      "package_url": "https://github.com/jeppevinkel/jellyfin-tizen-builds/releases/download/2026-11-30-1327/Jellyfin-10.11.z.wgt",
-      "sha256": "46ecf10777d5a396f2dbdc2e0dfc108bd33db2f548baea52c4f663731f8fd3cf",
-      "version": "2026-11-30-1327",
-      "size_bytes": 10612127,
+      "package_url": "https://github.com/jeppevinkel/jellyfin-tizen-builds/releases/download/2026-12-07-1310/Jellyfin-10.11.z.wgt",
+      "sha256": "5805e807e17af5ce2fb959548c8ceec2fdb9fac79a0d4c3133a261201604df20",
+      "version": "2026-12-07-1310",
+      "size_bytes": 10612135,
       "source_repo": "jeppevinkel/jellyfin-tizen-builds",
       "required_version": "2.3",
       "package_id": "AprZAARz4r",
       "icon_asset": "icons/jellyfin-10-11-z.png",
       "app_id": "AprZAARz4r.Jellyfin",
-      "downloads": 6388,
+      "downloads": 6508,
       "package_version": "0.1.0"
     },
     {
@@ -192,7 +192,7 @@
       "source_repo": "Moonfin-Client/Smart-TV",
       "package_id": "org.moonfin.webos",
       "root_required": false,
-      "downloads": 21715
+      "downloads": 21717
     },
     {
       "id": "nuviotv-official",
@@ -209,7 +209,7 @@
       "package_id": "NuvioTV001",
       "icon_asset": "icons/nuviotv-official.png",
       "app_id": "NuvioTV001.NuvioTV",
-      "downloads": 16675,
+      "downloads": 22299,
       "package_version": "1.5.2"
     },
     {
@@ -227,7 +227,7 @@
       "package_id": "Pel4g1c4Ap",
       "icon_asset": "icons/pelagica-tizen.png",
       "app_id": "Pel4g1c4Ap.pelagica",
-      "downloads": 1308,
+      "downloads": 1505,
       "package_version": "4.17.0"
     },
     {
@@ -245,7 +245,7 @@
       "package_id": "JZUbM5WimZ",
       "icon_asset": "icons/reiverr.png",
       "app_id": "JZUbM5WimZ.Reiverr",
-      "downloads": 1711,
+      "downloads": 1907,
       "package_version": "1.0.0"
     },
     {
@@ -261,7 +261,7 @@
       "source_repo": "zonya/sendspin-cinema-webos",
       "package_id": "com.sendspin.cinema",
       "root_required": false,
-      "downloads": 5564
+      "downloads": 5750
     },
     {
       "id": "stremio-tizen4",
@@ -278,7 +278,7 @@
       "package_id": "newslO9NqF",
       "icon_asset": "icons/stremio-tizen4.png",
       "app_id": "newslO9NqF.stremio",
-      "downloads": 9043,
+      "downloads": 9696,
       "package_version": "1.5.0"
     },
     {
@@ -296,7 +296,7 @@
       "package_id": "AprZAARz4r",
       "icon_asset": "icons/tacplayer.png",
       "app_id": "AprZAARz4r.Jellyfin",
-      "downloads": 981,
+      "downloads": 1093,
       "package_version": "0.1.0"
     },
     {
@@ -314,7 +314,7 @@
       "package_id": "VelvetTV00",
       "icon_asset": "icons/velvet-tv.png",
       "app_id": "VelvetTV00.VelvetTV",
-      "downloads": 1501,
+      "downloads": 1593,
       "package_version": "__VELVET_TV_VERSION__"
     },
     {
@@ -332,7 +332,7 @@
       "package_id": "b41x9K7qTn",
       "icon_asset": "icons/beam-tv.png",
       "app_id": "b41x9K7qTn.Beam",
-      "downloads": 3489,
+      "downloads": 3754,
       "package_version": "1.0.1"
     },
     {
@@ -350,7 +350,7 @@
       "package_id": "Tgm0wE9QkY",
       "icon_asset": "icons/playeravplay.png",
       "app_id": "Tgm0wE9QkY.PlayerAVPlay",
-      "downloads": 2081,
+      "downloads": 2190,
       "package_version": "0.2.1"
     },
     {
@@ -366,7 +366,7 @@
       "source_repo": "punktfunk/client-webos",
       "package_id": "io.dyptan.punktfunk.webos",
       "root_required": false,
-      "downloads": 1799
+      "downloads": 1800
     },
     {
       "id": "webos-com-subsonic-player",
@@ -381,7 +381,7 @@
       "source_repo": "pando85/subsonic-player-webos",
       "package_id": "com.subsonic.player",
       "root_required": false,
-      "downloads": 10862
+      "downloads": 11034
     },
     {
       "id": "tvapp",
@@ -398,7 +398,7 @@
       "package_id": "wAKjt4yhqx",
       "icon_asset": "icons/tvapp.png",
       "app_id": "wAKjt4yhqx.TVapp",
-      "downloads": 8679,
+      "downloads": 8999,
       "package_version": "1.0.0"
     },
     {
@@ -416,7 +416,7 @@
       "package_id": "IiieP4mr3S",
       "icon_asset": "icons/videoplayer.png",
       "app_id": "IiieP4mr3S.TVideoPlayer",
-      "downloads": 3434,
+      "downloads": 3567,
       "package_version": "1.0.0"
     },
     {
@@ -435,7 +435,7 @@
       "icon_asset": "icons/vlc-tv.png",
       "app_id": "madebypatk.vlcweb",
       "package_version": "1.4.0",
-      "downloads": 6544
+      "downloads": 6547
     },
     {
       "id": "webos-com-biliwebos-app",
@@ -450,7 +450,7 @@
       "source_repo": "asdf17128/bili-webos",
       "package_id": "com.biliwebos.app",
       "root_required": false,
-      "downloads": 16393
+      "downloads": 16916
     },
     {
       "id": "webos-com-crunchyroll-webos",
@@ -465,7 +465,7 @@
       "source_repo": "mateussouzaweb/crunchyroll-webos",
       "package_id": "com.crunchyroll.webos",
       "root_required": false,
-      "downloads": 125500
+      "downloads": 126194
     },
     {
       "id": "webos-com-crunchyroll-stream-app",
@@ -480,7 +480,7 @@
       "source_repo": "ediaz23/crunchyroll-webos-stream",
       "package_id": "com.crunchyroll.stream.app",
       "root_required": false,
-      "downloads": 37948
+      "downloads": 38311
     },
     {
       "id": "webos-com-cheerchen-decotv",
@@ -495,7 +495,7 @@
       "source_repo": "CheerChen/decotv-webos",
       "package_id": "com.cheerchen.decotv",
       "root_required": false,
-      "downloads": 3279
+      "downloads": 3520
     },
     {
       "id": "kicktv",
@@ -512,7 +512,7 @@
       "package_id": "CrKckTV001",
       "icon_asset": "icons/kicktv.png",
       "app_id": "CrKckTV001.KickTV",
-      "downloads": 3810,
+      "downloads": 4124,
       "package_version": "2.4.2"
     },
     {
@@ -530,7 +530,7 @@
       "package_id": "cFFG22dMoM",
       "icon_asset": "icons/ruvlive.png",
       "app_id": "cFFG22dMoM.RuvLive",
-      "downloads": 710,
+      "downloads": 797,
       "package_version": "5.0.0"
     },
     {
@@ -548,7 +548,7 @@
       "package_id": "XDg7NvGl3M",
       "icon_asset": "icons/ruvkids.png",
       "app_id": "XDg7NvGl3M.RuvKids",
-      "downloads": 713,
+      "downloads": 797,
       "package_version": "1.2.0"
     },
     {
@@ -566,7 +566,7 @@
       "package_id": "tAqY1qJuC5",
       "icon_asset": "icons/ruvmennta.png",
       "app_id": "tAqY1qJuC5.RuvMennta",
-      "downloads": 442,
+      "downloads": 518,
       "package_version": "1.0.0"
     },
     {
@@ -584,7 +584,7 @@
       "package_id": "ivydJ95guO",
       "icon_asset": "icons/ruvung.png",
       "app_id": "ivydJ95guO.RuvUng",
-      "downloads": 473,
+      "downloads": 547,
       "package_version": "1.0.0"
     },
     {
@@ -602,7 +602,7 @@
       "package_id": "Dng1NvQl3R",
       "icon_asset": "icons/ruvutvarp.png",
       "app_id": "Dng1NvQl3R.RuvUtvarp",
-      "downloads": 444,
+      "downloads": 522,
       "package_version": "1.0.0"
     },
     {
@@ -620,7 +620,7 @@
       "package_id": "FDg1NvGl3W",
       "icon_asset": "icons/ruvvod.png",
       "app_id": "FDg1NvGl3W.RuvVod",
-      "downloads": 576,
+      "downloads": 653,
       "package_version": "3.0.0"
     },
     {
@@ -636,7 +636,7 @@
       "source_repo": "TBSniller/SmartTwitchWebOSTV",
       "package_id": "com.tbsniller.smarttwitchwebostv",
       "root_required": false,
-      "downloads": 8837
+      "downloads": 9071
     },
     {
       "id": "webos-org-webosbrew-streamkatze",
@@ -651,7 +651,7 @@
       "source_repo": "informatic/streamkatze",
       "package_id": "org.webosbrew.streamkatze",
       "root_required": true,
-      "downloads": 41030
+      "downloads": 41137
     },
     {
       "id": "tizentube",
@@ -669,7 +669,7 @@
       "icon_asset": "icons/tizentube.png",
       "app_id": "xvvl3S1TT1.TizenTubeStandalone",
       "package_version": "2.0.1",
-      "downloads": 7265
+      "downloads": 7281
     },
     {
       "id": "tizenyoutube",
@@ -687,7 +687,7 @@
       "icon_asset": "icons/tizenyoutube.png",
       "app_id": "9Ur5IzDKqV.TizenYouTube",
       "package_version": "0.2.1",
-      "downloads": 7098
+      "downloads": 7100
     },
     {
       "id": "webos-com-willinux-tvh-app",
@@ -695,14 +695,14 @@
       "description": "Открытый проект willinuX-code/webos-tvheadend",
       "category": "Онлайн-сервисы и эфир",
       "platform": "webos",
-      "package_url": "https://github.com/WillinuX-Code/webos-tvheadend/releases/download/v0.8.5/com.willinux.tvh.app_0.8.5_all.ipk",
-      "sha256": "ebe797fdbc641dcb6f85c3a43d013782a35d47eca31de683eda48f6c257e0757",
-      "version": "0.8.5",
-      "size_bytes": 1979356,
+      "package_url": "https://github.com/WillinuX-Code/webos-tvheadend/releases/download/v0.8.6/com.willinux.tvh.app_0.8.6_all.ipk",
+      "sha256": "a40af5d489fef9e96f7a58c382468654b002326c2ffe4cbd5d4acb8bb2504082",
+      "version": "0.8.6",
+      "size_bytes": 1994488,
       "source_repo": "willinuX-code/webos-tvheadend",
       "package_id": "com.willinux.tvh.app",
       "root_required": false,
-      "downloads": 86460
+      "downloads": 86862
     },
     {
       "id": "smarttv-twitch",
@@ -719,7 +719,7 @@
       "package_id": "flbtxFhd64",
       "icon_asset": "icons/smarttv-twitch.png",
       "app_id": "flbtxFhd64.SmartTV",
-      "downloads": 3678,
+      "downloads": 3866,
       "package_version": "4.0.1"
     },
     {
@@ -735,7 +735,7 @@
       "source_repo": "adamff-dev/twitch-adfree-webos",
       "package_id": "twitch.adamffdev.v1",
       "root_required": false,
-      "downloads": 56563
+      "downloads": 57697
     },
     {
       "id": "webos-com-sk-app-lgtv-vpn",
@@ -750,7 +750,7 @@
       "source_repo": "sekrell/lgtv-vpn",
       "package_id": "com.sk.app.lgtv-vpn",
       "root_required": true,
-      "downloads": 24028
+      "downloads": 24721
     },
     {
       "id": "webos-youtube-leanback-v4",
@@ -765,7 +765,7 @@
       "source_repo": "webosbrew/youtube-webos",
       "package_id": "youtube.leanback.v4",
       "root_required": false,
-      "downloads": 1051883
+      "downloads": 1063945
     },
     {
       "id": "chiaki-tizen",
@@ -782,7 +782,7 @@
       "package_id": "ChIaKiTiZ0",
       "icon_asset": "icons/chiaki-tizen.png",
       "app_id": "ChIaKiTiZ0.ChiakiTizen",
-      "downloads": 3053,
+      "downloads": 3432,
       "package_version": "0.2.0"
     },
     {
@@ -798,7 +798,7 @@
       "source_repo": "mariotaku/ihsplay",
       "package_id": "org.mariotaku.ihsplay",
       "root_required": false,
-      "downloads": 78048
+      "downloads": 78423
     },
     {
       "id": "moonlight-chrome",
@@ -815,7 +815,7 @@
       "package_id": "MoonLightS",
       "icon_asset": "icons/moonlight-chrome.png",
       "app_id": "MoonLightS.MoonlightWasm",
-      "downloads": 3153,
+      "downloads": 3295,
       "package_version": "1.2.1"
     },
     {
@@ -831,7 +831,7 @@
       "source_repo": "mariotaku/moonlight-tv",
       "package_id": "com.limelight.webos",
       "root_required": false,
-      "downloads": 319541
+      "downloads": 323688
     },
     {
       "id": "moonlight-chrome-nogame",
@@ -848,7 +848,7 @@
       "package_id": "MoonLightS",
       "icon_asset": "icons/moonlight-chrome-nogame.png",
       "app_id": "MoonLightS.MoonlightWasm",
-      "downloads": 1480,
+      "downloads": 1566,
       "package_version": "1.2.1"
     },
     {
@@ -866,7 +866,7 @@
       "package_id": "MoonLightS",
       "icon_asset": "icons/moonlight-chrome-toypoodlegaming.png",
       "app_id": "MoonLightS.MoonlightWasm",
-      "downloads": 1446,
+      "downloads": 1537,
       "package_version": "1.2.1"
     },
     {
@@ -884,7 +884,7 @@
       "package_id": "MoonLightS",
       "icon_asset": "icons/moonlight-tizen.png",
       "app_id": "MoonLightS.MoonlightWasm",
-      "downloads": 39238,
+      "downloads": 41543,
       "package_version": "1.20.0"
     },
     {
@@ -902,7 +902,7 @@
       "package_id": "MoonLightS",
       "icon_asset": "icons/moonlight-forcegm-tizen.png",
       "app_id": "MoonLightS.MoonlightWasm",
-      "downloads": 5989,
+      "downloads": 6271,
       "package_version": "1.20.0"
     },
     {
@@ -918,7 +918,7 @@
       "source_repo": "webosbrew/chocolate-doom",
       "package_id": "org.chocolate-doom.demo",
       "root_required": false,
-      "downloads": 50542
+      "downloads": 50796
     },
     {
       "id": "doom",
@@ -935,7 +935,7 @@
       "package_id": "doomwasm01",
       "icon_asset": "icons/doom.png",
       "app_id": "doomwasm01.Doom",
-      "downloads": 4814,
+      "downloads": 4983,
       "package_version": "1.21"
     },
     {
@@ -951,7 +951,7 @@
       "source_repo": "mariotaku/FruitNinja",
       "package_id": "com.halfbrick.fruitninja",
       "root_required": false,
-      "downloads": 12558
+      "downloads": 13362
     },
     {
       "id": "gameboy-emulator",
@@ -968,7 +968,7 @@
       "package_id": "gbemutzn01",
       "icon_asset": "icons/gameboy-emulator.png",
       "app_id": "gbemutzn01.GBEmu",
-      "downloads": 3326,
+      "downloads": 3519,
       "package_version": "1.2.1"
     },
     {
@@ -984,7 +984,7 @@
       "source_repo": "7coil/webos-openttd",
       "package_id": "com.leondrolio.x.openttd",
       "root_required": false,
-      "downloads": 12171
+      "downloads": 12291
     },
     {
       "id": "webos-com-github-k4zmu2a-space-cadet-pinball",
@@ -999,7 +999,7 @@
       "source_repo": "webosbrew/SpaceCadetPinball",
       "package_id": "com.github.k4zmu2a.space-cadet-pinball",
       "root_required": false,
-      "downloads": 85713
+      "downloads": 86304
     },
     {
       "id": "webos-com-retroarch-webos",
@@ -1014,7 +1014,7 @@
       "source_repo": "webosbrew/RetroArch",
       "package_id": "com.retroarch.webos",
       "root_required": false,
-      "downloads": 50210
+      "downloads": 50969
     },
     {
       "id": "transporttycoondeluxe",
@@ -1031,7 +1031,7 @@
       "package_id": "NM5CXQae71",
       "icon_asset": "icons/transporttycoondeluxe.png",
       "app_id": "NM5CXQae71.OpenTTD",
-      "downloads": 1485,
+      "downloads": 1590,
       "package_version": "15.3"
     },
     {
@@ -1049,7 +1049,7 @@
       "package_id": "AirTizen01",
       "icon_asset": "icons/airtizen.png",
       "app_id": "AirTizen01.AirTizen",
-      "downloads": 13869,
+      "downloads": 14303,
       "package_version": "2.2.34"
     },
     {
@@ -1067,7 +1067,7 @@
       "package_id": "qL5oFoTHoJ",
       "icon_asset": "icons/fcastreceiver.png",
       "app_id": "qL5oFoTHoJ.FCastReceiver",
-      "downloads": 3336,
+      "downloads": 3513,
       "package_version": "1.0.0"
     },
     {
@@ -1083,7 +1083,7 @@
       "source_repo": "webosbrew/webos-bridge-64to32",
       "package_id": "org.webosbrew.bridge-64to32",
       "root_required": false,
-      "downloads": 5642
+      "downloads": 5843
     },
     {
       "id": "webos-com-amazoff-patcher",
@@ -1098,7 +1098,7 @@
       "source_repo": "azoffshowy/AmazOff",
       "package_id": "com.amazoff.patcher",
       "root_required": true,
-      "downloads": 18766
+      "downloads": 19598
     },
     {
       "id": "webos-com-pirate-refresh",
@@ -1113,7 +1113,7 @@
       "source_repo": "LucifersCircle/WebOS-Token-Refresh-App",
       "package_id": "com.pirate.refresh",
       "root_required": false,
-      "downloads": 93715
+      "downloads": 96566
     },
     {
       "id": "webos-org-webosbrew-cccbib",
@@ -1128,7 +1128,7 @@
       "source_repo": "volkovmqx/cccbib",
       "package_id": "org.webosbrew.cccbib",
       "root_required": false,
-      "downloads": 22719
+      "downloads": 22942
     },
     {
       "id": "webos-org-webosbrew-custom-screensaver",
@@ -1143,7 +1143,7 @@
       "source_repo": "webosbrew/custom-screensaver",
       "package_id": "org.webosbrew.custom-screensaver",
       "root_required": true,
-      "downloads": 59048
+      "downloads": 59375
     },
     {
       "id": "webos-io-github-beatcracker-decoderbench",
@@ -1158,7 +1158,7 @@
       "source_repo": "beatcracker/decoder-bench",
       "package_id": "io.github.beatcracker.decoderbench",
       "root_required": true,
-      "downloads": 3436
+      "downloads": 3556
     },
     {
       "id": "fireplace",
@@ -1175,7 +1175,7 @@
       "package_id": "lo9m3aevej",
       "app_id": "lo9m3aevej.firetv",
       "package_version": "0.0.1",
-      "downloads": 3550
+      "downloads": 3551
     },
     {
       "id": "webos-org-webosbrew-hbchannel",
@@ -1218,7 +1218,7 @@
       "source_repo": "webosbrew/hyperhdr-webos-loader",
       "package_id": "org.webosbrew.hyperhdr.loader",
       "root_required": true,
-      "downloads": 56478
+      "downloads": 56990
     },
     {
       "id": "webos-org-webosbrew-hyperion-ng-loader",
@@ -1233,7 +1233,7 @@
       "source_repo": "webosbrew/hyperion.ng-webos-loader",
       "package_id": "org.webosbrew.hyperion.ng.loader",
       "root_required": true,
-      "downloads": 43246
+      "downloads": 43490
     },
     {
       "id": "webos-org-oted-idlegif",
@@ -1248,7 +1248,7 @@
       "source_repo": "Oted/idlegif",
       "package_id": "org.oted.idlegif",
       "root_required": true,
-      "downloads": 4545
+      "downloads": 4689
     },
     {
       "id": "iperf3-tv",
@@ -1265,7 +1265,7 @@
       "package_id": "Iperf3TvAp",
       "icon_asset": "icons/iperf3-tv.png",
       "app_id": "Iperf3TvAp.iperf3tv",
-      "downloads": 1843,
+      "downloads": 1965,
       "package_version": "1.0.0"
     },
     {
@@ -1281,7 +1281,7 @@
       "source_repo": "dr0dr1dr2dr3/lgappupdateblocker",
       "package_id": "org.webosbrew.appupdateblocker",
       "root_required": true,
-      "downloads": 23391
+      "downloads": 24211
     },
     {
       "id": "webos-org-webosbrew-inputhook",
@@ -1296,7 +1296,7 @@
       "source_repo": "Simon34545/lginputhook",
       "package_id": "org.webosbrew.inputhook",
       "root_required": true,
-      "downloads": 72840
+      "downloads": 73873
     },
     {
       "id": "webos-org-litefin-app",
@@ -1311,7 +1311,7 @@
       "source_repo": "MoazSalem/litefin",
       "package_id": "org.litefin.app",
       "root_required": false,
-      "downloads": 16647
+      "downloads": 17548
     },
     {
       "id": "webos-org-webosbrew-piccap",
@@ -1326,7 +1326,7 @@
       "source_repo": "TBSniller/piccap",
       "package_id": "org.webosbrew.piccap",
       "root_required": true,
-      "downloads": 63783
+      "downloads": 64308
     },
     {
       "id": "webos-ui30",
@@ -1341,7 +1341,7 @@
       "source_repo": "Bahoue/OnOff-Remote",
       "package_id": "ui30",
       "root_required": false,
-      "downloads": 22390
+      "downloads": 22544
     },
     {
       "id": "rtsp-camera-viewer",
@@ -1358,7 +1358,7 @@
       "package_id": "rfhFEcdD35",
       "icon_asset": "icons/rtsp-camera-viewer.png",
       "app_id": "rfhFEcdD35.CameraDevice",
-      "downloads": 1751,
+      "downloads": 1920,
       "package_version": "1.0.0"
     },
     {
@@ -1374,7 +1374,7 @@
       "source_repo": "depau/webos-sound-mode-fix.git",
       "package_id": "eu.depau.webos.soundmodefix",
       "root_required": true,
-      "downloads": 18454
+      "downloads": 18642
     },
     {
       "id": "tizenbrew",
@@ -1391,7 +1391,7 @@
       "package_id": "xvvl3S1bvH",
       "icon_asset": "icons/tizenbrew.png",
       "app_id": "xvvl3S1bvH.TizenBrewStandalone",
-      "downloads": 20994,
+      "downloads": 22531,
       "package_version": "2.0.5"
     },
     {
@@ -1409,7 +1409,7 @@
       "package_id": "xvvl3S1bvH",
       "app_id": "xvvl3S1bvH.TizenBrewStandalone",
       "package_version": "2.0.5",
-      "downloads": 208412
+      "downloads": 212255
     },
     {
       "id": "tizenfeed",
@@ -1427,7 +1427,7 @@
       "icon_asset": "icons/tizenfeed.png",
       "app_id": "y3ckmhs1Ds.Tizengram",
       "package_version": "1.0.0",
-      "downloads": 1394
+      "downloads": 1395
     },
     {
       "id": "audiorecorder",
@@ -1444,7 +1444,7 @@
       "package_id": "yKdEw6j88z",
       "icon_asset": "icons/audiorecorder.png",
       "app_id": "yKdEw6j88z.TizenTVAudioRecorder",
-      "downloads": 1582,
+      "downloads": 1687,
       "package_version": "1.0.0"
     },
     {
@@ -1460,7 +1460,7 @@
       "source_repo": "Informatic/webos-vncserver",
       "package_id": "org.webosbrew.vncserver",
       "root_required": true,
-      "downloads": 35090
+      "downloads": 35273
     },
     {
       "id": "webos-org-aabytt-webos-custom-screensaver-aerial",
@@ -1475,7 +1475,7 @@
       "source_repo": "aabytt/custom-screensaver-aerial",
       "package_id": "org.aabytt.webos.custom-screensaver-aerial",
       "root_required": true,
-      "downloads": 43285
+      "downloads": 44106
     },
     {
       "id": "webos-org-rchalaaa-webos-custom-screensaver",
@@ -1490,7 +1490,7 @@
       "source_repo": "rchalaaa/custom-screensaver",
       "package_id": "org.rchalaaa.webos.custom-screensaver",
       "root_required": true,
-      "downloads": 10111
+      "downloads": 10801
     },
     {
       "id": "webos-pl-krzywro-webos-bluetooth-disabler",
@@ -1505,7 +1505,7 @@
       "source_repo": "krzywro/webos-bluetooth-disabler",
       "package_id": "pl.krzywro.webos-bluetooth-disabler",
       "root_required": true,
-      "downloads": 14541
+      "downloads": 14842
     },
     {
       "id": "webos-com-github-gprot42-webosterminal",
@@ -1520,7 +1520,7 @@
       "source_repo": "gprot42/webos-terminal",
       "package_id": "com.github.gprot42.webosterminal",
       "root_required": true,
-      "downloads": 8291
+      "downloads": 8616
     },
     {
       "id": "webos-com-open-hidden-menu",
@@ -1535,7 +1535,7 @@
       "source_repo": "nguy3nloan1986-dotcom/Open-Service-Menu",
       "package_id": "com.open.hidden.menu",
       "root_required": false,
-      "downloads": 9152
+      "downloads": 9635
     }
   ]
 }
